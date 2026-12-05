@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dimple Sravani — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Dimple Sravani, a computer science student and web developer: about, skills, projects, achievements and contact."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="portfolio.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav">
+        <a class="brand" href="#home">Dimple<span class="dot">.</span></a>
+
+        <!-- hidden anchor targets: they drive the phone menu with :target -->
+        <span id="menu-open" class="menu-target"></span>
+        <span id="menu-close" class="menu-target"></span>
+
+        <a href="#menu-open" class="burger burger-open" aria-label="Open menu"
+          ><span></span
+        ></a>
+        <a href="#menu-close" class="burger burger-close" aria-label="Close menu"
+          ><span></span
+        ></a>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 1. Home / hero ---------------------------------------------------- -->
+      <section class="hero-bg" id="home">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">👋 Hello, I'm</p>
+            <h1 class="hero-title">
+              Dimple <span class="text-gradient italic">Sravani</span>
+            </h1>
+            <p class="hero-role">Computer Science Student &amp; Web Developer</p>
+            <p class="hero-intro">
+              I build clean, responsive web experiences and enjoy turning ideas
+              into working products. Currently exploring full-stack
+              development, UI design and data-driven apps.
+            </p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="#projects">View my projects</a>
+              <a class="btn btn-outline" href="#contact">Get in touch</a>
+            </div>
+          </div>
+
+          <div class="photo-frame">
+            <div class="photo">
+              <img src="dimple.png.jpg" alt="Portrait of Dimple Sravani" />
+            </div>
+            <div class="badge">
+              <p class="badge-num">4+</p>
+              <p class="badge-label">Academic projects</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-strip">
+          <div class="container skill-strip-inner">
+            <span>Python</span>
+            <span>Java</span>
+            <span>C</span>
+            <span>JavaScript</span>
+            <span>SQL</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>React</span>
+            <span>Tailwind CSS</span>
+            <span>Node.js</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About ---------------------------------------------------------- -->
+      <section class="container section" id="about">
+        <h2 class="section-title section-title-lg">About me</h2>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I'm Dimple Sravani, a computer science student who loves building
+              things for the web. I enjoy the mix of logic and design that goes
+              into a great user experience.
+            </p>
+            <p>
+              Outside of coursework I take part in hackathons, contribute to
+              college tech clubs and keep learning new tools through online
+              courses.
+            </p>
+          </div>
+
+          <dl class="facts">
+            <div>
+              <dt class="fact-label">Location</dt>
+              <dd class="fact-value">Hyderabad, India</dd>
+            </div>
+            <div>
+              <dt class="fact-label">Email</dt>
+              <dd class="fact-value">dimple.sravani@example.com</dd>
+            </div>
+            <div>
+              <dt class="fact-label">Phone</dt>
+              <dd class="fact-value">+91 98765 43210</dd>
+            </div>
+            <div>
+              <dt class="fact-label">Languages</dt>
+              <dd class="fact-value">English, Telugu, Hindi</dd>
+            </div>
+          </dl>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 72px">Education</h2>
+        <ol class="timeline">
+          <li>
+            <p class="timeline-years">2022 – 2026</p>
+            <h3>B.Tech, Computer Science &amp; Engineering</h3>
+            <p class="place">XYZ Institute of Technology · CGPA 8.7 / 10</p>
+          </li>
+          <li>
+            <p class="timeline-years">2020 – 2022</p>
+            <h3>Intermediate (MPC)</h3>
+            <p class="place">ABC Junior College · 94%</p>
+          </li>
+          <li>
+            <p class="timeline-years">2020</p>
+            <h3>Secondary School Certificate</h3>
+            <p class="place">Sunrise High School · GPA 10 / 10</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 3. Skills --------------------------------------------------------- -->
+      <section class="container section" id="skills">
+        <h2 class="section-title section-title-lg">Technical skills</h2>
+        <p class="lede" style="margin-top: 12px">
+          Tools and languages I use for coursework and personal projects.
+        </p>
+
+        <div class="skill-grid">
+          <div class="skill-card">
+            <h3>Languages</h3>
+            <div class="chip-row">
+              <span class="chip">Python</span>
+              <span class="chip">Java</span>
+              <span class="chip">C</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">SQL</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Frontend</h3>
+            <div class="chip-row">
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">React</span>
+              <span class="chip">Tailwind CSS</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Backend</h3>
+            <div class="chip-row">
+              <span class="chip">Node.js</span>
+              <span class="chip">Express</span>
+              <span class="chip">REST APIs</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Tools</h3>
+            <div class="chip-row">
+              <span class="chip">Git &amp; GitHub</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">Figma</span>
+              <span class="chip">MySQL</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Projects ------------------------------------------------------- -->
+      <section class="container section" id="projects">
+        <h2 class="section-title section-title-lg">Projects</h2>
+        <p class="lede" style="margin-top: 12px">
+          A selection of academic and personal projects I've built.
+        </p>
+
+        <div class="card-grid">
+          <article class="project-card">
+            <div class="art art-1"><h2>Smart Attendance System</h2></div>
+            <div class="project-body">
+              <div class="chip-row">
+                <span class="chip chip-secondary">Python</span>
+                <span class="chip chip-secondary">OpenCV</span>
+              </div>
+              <h3>Smart Attendance System</h3>
+              <p>
+                Face-recognition attendance tracker that marks students present
+                from a classroom camera feed and exports daily reports.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="art art-2"><h2>Campus Event Hub</h2></div>
+            <div class="project-body">
+              <div class="chip-row">
+                <span class="chip chip-secondary">React</span>
+                <span class="chip chip-secondary">Node.js</span>
+              </div>
+              <h3>Campus Event Hub</h3>
+              <p>
+                A web app where college clubs post events and students
+                register, with filters by date and category.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="art art-3"><h2>Weather Dashboard</h2></div>
+            <div class="project-body">
+              <div class="chip-row">
+                <span class="chip chip-secondary">JavaScript</span>
+                <span class="chip chip-secondary">API</span>
+              </div>
+              <h3>Weather Dashboard</h3>
+              <p>
+                Responsive dashboard showing live weather and a 5-day forecast
+                for any city using a public weather API.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="art art-4"><h2>Library Management</h2></div>
+            <div class="project-body">
+              <div class="chip-row">
+                <span class="chip chip-secondary">Java</span>
+                <span class="chip chip-secondary">MySQL</span>
+              </div>
+              <h3>Library Management</h3>
+              <p>
+                Desktop application to manage book issue, return and fines with
+                an admin panel and search.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 72px">
+          Achievements &amp; certifications
+        </h2>
+        <ul class="achievement-grid">
+          <li class="achievement">
+            <span class="achievement-icon">🏆</span>
+            <div>
+              <h3>Winner — College Hackathon 2025</h3>
+              <p>First place among 40 teams for the Campus Event Hub project.</p>
+            </div>
+          </li>
+          <li class="achievement">
+            <span class="achievement-icon">🎓</span>
+            <div>
+              <h3>Python for Everybody</h3>
+              <p>Certification — Coursera, University of Michigan.</p>
+            </div>
+          </li>
+          <li class="achievement">
+            <span class="achievement-icon">🎓</span>
+            <div>
+              <h3>Responsive Web Design</h3>
+              <p>Certification — freeCodeCamp.</p>
+            </div>
+          </li>
+          <li class="achievement">
+            <span class="achievement-icon">⭐</span>
+            <div>
+              <h3>Top 5% — Coding Contest</h3>
+              <p>Ranked in the top 5% in a national online coding contest.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 5. Contact -------------------------------------------------------- -->
+      <section class="hero-bg" id="contact">
+        <div class="container contact-wrap">
+          <h2 class="contact-title">
+            Let's <span class="text-gradient italic">connect</span>
+          </h2>
+          <p class="contact-lede">
+            Open to internships, collaborations and friendly chats about tech.
+          </p>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <p class="contact-icon">📧</p>
+              <p class="contact-label">Email</p>
+              <a class="contact-value" href="mailto:dimple.sravani@example.com"
+                >dimple.sravani@example.com</a
+              >
+            </div>
+            <div class="contact-card">
+              <p class="contact-icon">📞</p>
+              <p class="contact-label">Phone</p>
+              <a class="contact-value" href="tel:+919876543210"
+                >+91 98765 43210</a
+              >
+            </div>
+            <div class="contact-card">
+              <p class="contact-icon">📍</p>
+              <p class="contact-label">Location</p>
+              <p class="contact-value">Hyderabad, India</p>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a
+              class="social-pill"
+              href="https://github.com/"
+              target="_blank"
+              rel="noreferrer"
+              >GitHub</a
+            >
+            <a
+              class="social-pill"
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noreferrer"
+              >LinkedIn</a
+            >
+            <a
+              class="social-pill"
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noreferrer"
+              >Instagram</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-name">Dimple Sravani</p>
+          <p class="footer-role">Computer Science Student &amp; Web Developer</p>
+        </div>
+        <div class="footer-contact">
+          <p>dimple.sravani@example.com</p>
+          <p>+91 98765 43210</p>
+          <p>Hyderabad, India</p>
+        </div>
+        <div class="footer-social">
+          <a href="https://github.com/" target="_blank" rel="noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/"
+            target="_blank"
+            rel="noreferrer"
+            >LinkedIn</a
+          >
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noreferrer"
+            >Instagram</a
+          >
+        </div>
+      </div>
+      <p class="footer-bottom">© 2026 Dimple Sravani. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
